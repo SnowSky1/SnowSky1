@@ -11,7 +11,7 @@ I build tools for AI agents with TypeScript, Python, and Windows automation.
 My work includes agent integrations, session reliability, image-generation tooling,
 and reproducible fixes in existing codebases.
 
-**[个人作品集 · 作品与探索](http://122.51.52.78:8088/)**  
+**[个人作品集 · 作品与探索](https://snowsky1.github.io/)**  
 十二个可打开的项目：Agent 系统研究、交互叙事与网站复刻。
 
 **[个人展示 · Agent 与 AI](http://122.51.52.78/)**  
@@ -73,4 +73,4 @@ assumptions visible in its reports.
 - Document what was tested and what still needs real-environment verification.
 
 For a project question or bug report, please open an issue in the relevant
-repository. For a tour of my work, visit **[个人作品集 · 作品与探索](http://122.51.52.78:8088/)** and **[Agent 与 AI](http://122.51.52.78/)**.
+repository. For a tour of my work, visit **[个人作品集 · 作品与探索](https://snowsky1.github.io/)** and **[Agent 与 AI](http://122.51.52.78/)**.
